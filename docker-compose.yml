@@ -1,0 +1,21 @@
+name: diana-pacote
+services:
+  db-demo:
+    image: postgres:15
+    container_name: db-demo
+    environment:
+      POSTGRES_USER: diana
+      POSTGRES_PASSWORD: diana_demo
+      POSTGRES_DB: datalake_demo
+    ports:
+      - "5440:5432"
+    volumes:
+      - dbdemo_data:/var/lib/postgresql/data
+      - ./diana_demo.sql:/docker-entrypoint-initdb.d/10-diana_demo.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U diana -d datalake_demo"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+volumes:
+  dbdemo_data:
