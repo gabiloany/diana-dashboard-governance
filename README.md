@@ -21,7 +21,7 @@ O processo tem três etapas:
 
 | Arquivo | Descrição |
 |---|---|
-| `LEIAME.md` | Este roteiro |
+| `README.md` | Este roteiro |
 | `docker-compose.yml` | Configuração que sobe o banco de demonstração |
 | `diana_demo.sql` | Dados fictícios (carregados automaticamente na primeira execução) |
 | `dashboard_diana.zip` | Dashboard para importação no Superset. **Não descompactar** |
