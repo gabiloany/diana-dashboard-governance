@@ -3,7 +3,7 @@
 **Pacote de demonstração**
 
 > **ATENÇÃO – DADOS FICTÍCIOS.** Todos os dados deste pacote foram gerados por programa.
-> Não representam pessoas, cadastros ou municípios reais.
+> Não representam pessoas, cadastros dos municípios reais.
 
 ---
 
