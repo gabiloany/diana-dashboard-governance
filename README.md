@@ -218,12 +218,3 @@ Este pacote é uma demonstração local com carga estática única. Não inclui 
 ## 6. Contato
 
 Gabrielle Loany – gabrielle.couto@einstein.br
-
----
-
-## 7. Histórico de alterações
-
-| Versão | Alterações |
-|---|---|
-| 1.1 | Senha removida do compose e do README (uso de `.env`/`.env.example`); novo passo de criação do `.env`; imagem PostgreSQL fixada por versão e digest; orientação `extra_hosts` para Linux; explicação sobre `CURRENT_DATE`; numeração das seções corrigida; seção de escopo e histórico; pasta `sql/` com o SQL de cada dataset; descrições preenchidas nos datasets e colunas do dashboard; texto sobre a data de referência na aba Informações Científicas. |
-| 1.0 | Versão inicial. |
