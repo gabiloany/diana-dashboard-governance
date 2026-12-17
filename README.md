@@ -209,12 +209,6 @@ Para apenas parar o banco, sem apagar nada: `docker compose stop`
 
 ---
 
-## 5. Escopo e limitações
-
-Este pacote é uma demonstração local com carga estática única. Não inclui pipeline contínuo, monitoramento/alertas, backup, TLS ou controle de acesso por linha; esses itens são tratados fora do escopo desta entrega.
-
----
-
-## 6. Contato
+## 5. Contato
 
 Gabrielle Loany – gabrielle.couto@einstein.br
